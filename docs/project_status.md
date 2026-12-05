@@ -2,12 +2,12 @@
 
 日期：2026-12-04
 
-## V1.8 发布候选
+## V1.8 已发布
 
-- V1.8 四个输出已构建：x86 LLD 8,704 B、x86 Crinkler 4,256 B、x64 LLD 10,752 B、x64 UPX 8,192 B。最小压缩输出为 **4,256 B**。
+- V1.8 四个输出已发布：x86 LLD 8,704 B、x86 Crinkler 4,256 B、x64 LLD 10,752 B、x64 UPX 8,192 B。最小压缩输出为 **4,256 B**。
 - 改动包括 VirtuaNES 64 色表、单个 17 ms 帧定时器、命令行参数回归宏隔离和独立错误处理调试宏。
 - PE 架构核对通过，x64 UPX 检查通过；未启动 GUI 或游戏运行验证。
-- V1.8 源码、构建脚本、地图、对象、发布说明及输出保存在 `dist/V1.8/`；GitHub 发布目标为标签 `v1.8`。
+- V1.8 源码、构建脚本、地图、对象、发布说明及输出保存在 `dist/V1.8/`；标签 `v1.8` 指向发布提交 `ecca494`。GitHub Release: https://github.com/stonechs/smolnes/releases/tag/v1.8
 
 - 2026-12-04：默认 NES 调色板改为 VirtuaNES 0.97 的 `m_PalDefault` 64 色表，并按当前 DIB 通道掩码转换；标题背景索引 `0x17` 对应 VirtuaNES 的 `#C07000`。编译核对后未启动 GUI，实际画面待确认。
 
