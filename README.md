@@ -38,18 +38,18 @@ The V1.X source and release files are maintained on the [`v1.x-windows-native` b
 
 V3.2 moved audio output to WinMM window callbacks. V3.3 added NES DMC (1-bit DPCM) playback, making the drum samples in Contra's background music clearly audible and improving its sound. V3.4 uses integer audio synthesis and mixing, a 60 fps audio clock, and a 50 ms playback queue while retaining dual-timer frame pacing.
 
-V3.5 adds x86 support for single-file, single-stream LZMA1 `.7z` ROMs. x64 continues to load uncompressed `.nes` ROMs only. The headless regression passed 116 LZMA1 archives in both debug and release paths; 3 unsupported methods were skipped.
+V3.5 added x86 support for single-file, single-stream LZMA1 `.7z` ROMs. x64 continues to load uncompressed `.nes` ROMs only. V3.6 uses the VirtuaNES 0.97 default 64-color palette and retains the V3.5 ROM-loading support.
 
-| V3.5 output | Size |
+| V3.6 output | Size |
 | --- | ---: |
 | x86 Clang + LLD | 16,384 B |
 | x86 Clang + Crinkler SLOW | 8,373 B |
 | x64 Clang + LLD | 17,920 B |
 | x64 Clang + UPX | 12,288 B |
 
-The local V3.5 x86 build disables vectorization and uses Crinkler SLOW, producing an 8,373 B compressed output. The already published GitHub `v3.5` asset remains the original FAST build at 8,431 B; these local changes have not been pushed or republished.
+The x86 V3.6 build disables vectorization and uses Crinkler SLOW, producing an 8,373 B compressed output, 58 B smaller than the V3.5 GitHub asset. The x64 output sizes remain unchanged.
 
-The four V3.5 executables are available from the [GitHub Release](https://github.com/stonechs/smolnes/releases/tag/v3.5). Its source snapshot, build files, maps, regression results, release files, and hashes are in [`dist/V3.5/final/`](dist/V3.5/final/). The V3.4 baseline package is in [`dist/V3.4/final/`](dist/V3.4/final/).
+The four V3.6 executables are available from the [GitHub Release](https://github.com/stonechs/smolnes/releases/tag/v3.6). The release source snapshot, build files, maps, outputs, and hashes are in [`dist/V3.6/final/`](dist/V3.6/final/). The previous [V3.5 release](https://github.com/stonechs/smolnes/releases/tag/v3.5) and its package remain available in [`dist/V3.5/final/`](dist/V3.5/final/).
 
 V3 builds use Clang `-Oz` for x86 and Clang `-Oz -flto` for x64; x86 uses Crinkler and x64 uses UPX for the packed outputs.
 
@@ -58,10 +58,10 @@ V3 builds use Clang `-Oz` for x86 and Clang `-Oz -flto` for x64; x86 uses Crinkl
 Start the executable without arguments to open the ROM picker, or pass one simple ROM path:
 
 ```text
-smolnes-v3.5-clang-x86.exe game.nes
+smolnes-v3.6-clang-x86.exe game.nes
 ```
 
-The command-line reader does not handle quoted paths with spaces. In the V3.5 x86 build, the file picker also lists `.7z` files.
+The command-line reader does not handle quoted paths with spaces. In the V3.6 x86 build, the file picker also lists `.7z` files.
 
 | NES control | Key |
 | --- | --- |

@@ -1,9 +1,13 @@
 # 项目状态
 
-更新日期：2026-12-04
+更新日期：2026-12-05
 
-- 2026-12-04：默认 NES 调色板改为 VirtuaNES 0.97 的 `m_PalDefault` 64 色表，并按本项目 DIB 的通道掩码转换；标题面板颜色索引 `0x17` 对应 VirtuaNES 源色 `#C07000`。完成源码编译核对，未启动 GUI，实际画面尚待确认。
-- 当前基线：smolnes Windows-native V3.5，位于 `dist/V3.5/final/`。
+- 当前基线：smolnes Windows-native V3.6，位于 `dist/V3.6/final/`。
+- V3.6：采用 VirtuaNES 0.97 `m_PalDefault` 64 色表，按项目 DIB 通道掩码转换；标题面板颜色索引 `0x17` 对应源色 `#C07000`。GUI 画面尚未实测。
+- V3.6 x86 保留 `-fno-vectorize -fno-slp-vectorize` 并用 Crinkler SLOW，成品 8,373 B，比 V3.5 GitHub FAST 版少 58 B。四个输出：x86 LLD 16,384 B、x86 Crinkler 8,373 B、x64 LLD 17,920 B、x64 UPX 12,288 B；SHA-256 见 `dist/V3.6/final/release/SHA256SUMS.txt`。
+- V3.6 构建成功，UPX 完整性检查通过；未运行 ROM 回归、GUI、游戏或音频测试。
+- V3.6 发布标签：`v3.6`；发布包见 `dist/V3.6/final/`。
+- V3.5 历史版本：x86 支持单文件、单数据流 LZMA1 `.7z` ROM，x64 仍仅支持 `.nes`；V3.5 Release 仍保留在 GitHub。
 - V3.5：x86 新增单文件、单数据流 LZMA1 `.7z` ROM 支持；x64 仍只支持 `.nes`。四个 exe 已发布在 GitHub Release [`v3.5`](https://github.com/stonechs/smolnes/releases/tag/v3.5)。
 - 发布提交：`6998e68`；标签 `v3.5` 指向该提交，`main` 和标签均已推送到 `stonechs`。
 - GitHub `v3.5` 发布输出：x86 LLD 16,384 B、x86 Crinkler FAST 8,431 B、x64 LLD 17,920 B、x64 UPX 12,288 B。

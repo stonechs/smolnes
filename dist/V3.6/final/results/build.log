@@ -1,0 +1,237 @@
+  正在创建库 D:\2026work\smolnes\dist\V3.6\final\build-support\objects\msvcrt-malloc.lib 和对象 D:\2026work\smolnes\dist\V3.6\final\build-support\objects\msvcrt-malloc.exp
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:24: warning: operator '>>' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                     ~~~^~~ ~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:24: note: place parentheses around the '-' expression to silence this warning
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                        ^
+      |                     (     )
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:39: warning: operator '>>' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                            ~~ ~~~~~~~~^~~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:39: note: place parentheses around the '-' expression to silence this warning
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                                       ^
+      |                               (           )
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:68: warning: operator '<<' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                                                              ~~ ~~~^~~~~~~~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:68: note: place parentheses around the '-' expression to silence this warning
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                                                                    ^
+      |                                                                 (           )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1009:19: warning: operator '>>' has lower precedence than '+'; '+' will be evaluated first [-Wshift-op-parentheses]
+ 1009 |       cross = PCL + (int8_t)val >> 8;
+      |               ~~~~^~~~~~~~~~~~~ ~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:1009:19: note: place parentheses around the '+' expression to silence this warning
+ 1009 |       cross = PCL + (int8_t)val >> 8;
+      |                   ^
+      |               (                )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1133:42: warning: operator '?:' has lower precedence than '|'; '|' will be evaluated first [-Wbitwise-conditional-parentheses]
+ 1133 |     val = opcodelo5 < 28 | opcode == 190 ? Y : X;
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^
+D:\2026work\smolnes\src\deobfuscated_win32.c:1133:42: note: place parentheses around the '|' expression to silence this warning
+ 1133 |     val = opcodelo5 < 28 | opcode == 190 ? Y : X;
+      |                                          ^
+      |           (                             )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1133:42: note: place parentheses around the '?:' expression to evaluate it first
+ 1133 |     val = opcodelo5 < 28 | opcode == 190 ? Y : X;
+      |                                          ^
+      |                            (                    )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1208:55: warning: operator '?:' has lower precedence than '|'; '|' will be evaluated first [-Wbitwise-conditional-parentheses]
+ 1208 |       uint8_t *reg = opcode % 4 == 2 | opcodehi3 == 7 ? &X
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^
+D:\2026work\smolnes\src\deobfuscated_win32.c:1208:55: note: place parentheses around the '|' expression to silence this warning
+ 1208 |       uint8_t *reg = opcode % 4 == 2 | opcodehi3 == 7 ? &X
+      |                                                       ^
+      |                      (                               )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1208:55: note: place parentheses around the '?:' expression to evaluate it first
+ 1208 |       uint8_t *reg = opcode % 4 == 2 | opcodehi3 == 7 ? &X
+      |                                                       ^
+      |                                        (
+ 1209 |                      : opcode % 4 == 1                ? &A
+ 1210 |                                                       : &Y;
+      |
+      |                                                           )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1246:32: warning: operator '>>' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+ 1246 |                 shift_hi >> 14 - fine_x & 2 | shift_lo >> 15 - fine_x & 1;
+      |                          ~~ ~~~^~~~~~~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:1246:32: note: place parentheses around the '-' expression to silence this warning
+ 1246 |                 shift_hi >> 14 - fine_x & 2 | shift_lo >> 15 - fine_x & 1;
+      |                                ^
+      |                             (          )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1246:62: warning: operator '>>' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+ 1246 |                 shift_hi >> 14 - fine_x & 2 | shift_lo >> 15 - fine_x & 1;
+      |                                                        ~~ ~~~^~~~~~~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:1246:62: note: place parentheses around the '-' expression to silence this warning
+ 1246 |                 shift_hi >> 14 - fine_x & 2 | shift_lo >> 15 - fine_x & 1;
+      |                                                              ^
+      |                                                           (          )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1248:32: warning: operator '>>' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+ 1248 |                 shift_at >> 28 - fine_x * 2 & 12;
+      |                          ~~ ~~~^~~~~~~~~~~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:1248:32: note: place parentheses around the '-' expression to silence this warning
+ 1248 |                 shift_at >> 28 - fine_x * 2 & 12;
+      |                                ^
+      |                             (              )
+9 warnings generated.
+lld-link: warning: .idata=.rdata: already merged into .text
+Crinkler 3.0b (Jul 30 2026) (c) 2005-2026 Aske Simon Christensen & Rune Stubbe
+
+Target: D:\2026work\smolnes\dist\V3.6\final\release\smolnes-v3.6-clang-x86-crinkler.exe
+Tiny compressor: NO
+Tiny import: NO
+Subsystem type: WINDOWS
+Large address aware: NO
+Compression mode: SLOW
+Saturate counters: NO
+Hash size: 32 MB
+Hash tries: 100
+Order tries: 0
+Reuse mode: OFF (no file specified)
+Report: NONE
+Transforms: CALLS
+Replace DLLs: NONE
+Fallback DLLs: NONE
+Range DLLs: NONE
+Exports: NONE
+
+Loading D:\2026work\smolnes\dist\V3.6\final\build-support\objects\v36-x86-main.obj...
+Loading D:\2026work\smolnes\dist\V3.6\final\build-support\objects\v36-x86-apu.obj...
+Loading D:\2026work\smolnes\dist\V3.6\final\build-support\objects\v36-x86-audio.obj...
+Loading D:\2026work\smolnes\dist\V3.6\final\build-support\objects\v36-x86-sevenzip.obj...
+Loading D:\2026work\smolnes\dist\V3.6\final\build-support\objects\v36-x86-lzma.obj...
+Loading D:\2026work\smolnes\dist\V3.6\final\build-support\objects\msvcrt-malloc.lib...
+Loading kernel32.lib...
+Loading user32.lib...
+Loading gdi32.lib...
+Loading comdlg32.lib...
+Loading winmm.lib...
+Loading libcmt.lib...
+
+Linking...
+
+
+: warning LNK: Import 'DefWindowProcA' from 'user32' uses forwarded RVA. Replaced by 'NtdllDefWindowProc_A' from 'ntdll'
+Total text size: 393
+
+Calls transformed: 90
+
+Uncompressed size of Code:               12691
+Uncompressed size of Data:                1372
+Uncompressed size of Uninitialized:    2330429
+
+|-- Estimating models for Code ----------------------------|
+............................................................   0m04s
+Estimated compressed size of Code: 7133.96
+
+|-- Estimating models for Data ----------------------------|
+............................................................   0m00s
+Estimated compressed size of Data: 677.62
+
+Ideal compressed size of Code: 7133.95
+Ideal compressed size of Data: 677.61
+Ideal compressed total size: 7811.56
+
+|-- Optimizing hash table size ----------------------------|
+............................................................   0m04s
+Real compressed total size: 7948
+Bytes lost to hashing: 136.44
+
+
+Output file: D:\2026work\smolnes\dist\V3.6\final\release\smolnes-v3.6-clang-x86-crinkler.exe
+Final file size: 8373
+
+time spent: 0m12s
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:24: warning: operator '>>' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                     ~~~^~~ ~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:24: note: place parentheses around the '-' expression to silence this warning
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                        ^
+      |                     (     )
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:39: warning: operator '>>' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                            ~~ ~~~~~~~~^~~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:39: note: place parentheses around the '-' expression to silence this warning
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                                       ^
+      |                               (           )
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:68: warning: operator '<<' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                                                              ~~ ~~~^~~~~~~~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:605:68: note: place parentheses around the '-' expression to silence this warning
+  605 |     return rom[(prg[hi - 8 >> prgbits - 12] & (rom_header[4] << 14 - prgbits) - 1)
+      |                                                                    ^
+      |                                                                 (           )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1009:19: warning: operator '>>' has lower precedence than '+'; '+' will be evaluated first [-Wshift-op-parentheses]
+ 1009 |       cross = PCL + (int8_t)val >> 8;
+      |               ~~~~^~~~~~~~~~~~~ ~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:1009:19: note: place parentheses around the '+' expression to silence this warning
+ 1009 |       cross = PCL + (int8_t)val >> 8;
+      |                   ^
+      |               (                )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1133:42: warning: operator '?:' has lower precedence than '|'; '|' will be evaluated first [-Wbitwise-conditional-parentheses]
+ 1133 |     val = opcodelo5 < 28 | opcode == 190 ? Y : X;
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^
+D:\2026work\smolnes\src\deobfuscated_win32.c:1133:42: note: place parentheses around the '|' expression to silence this warning
+ 1133 |     val = opcodelo5 < 28 | opcode == 190 ? Y : X;
+      |                                          ^
+      |           (                             )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1133:42: note: place parentheses around the '?:' expression to evaluate it first
+ 1133 |     val = opcodelo5 < 28 | opcode == 190 ? Y : X;
+      |                                          ^
+      |                            (                    )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1208:55: warning: operator '?:' has lower precedence than '|'; '|' will be evaluated first [-Wbitwise-conditional-parentheses]
+ 1208 |       uint8_t *reg = opcode % 4 == 2 | opcodehi3 == 7 ? &X
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^
+D:\2026work\smolnes\src\deobfuscated_win32.c:1208:55: note: place parentheses around the '|' expression to silence this warning
+ 1208 |       uint8_t *reg = opcode % 4 == 2 | opcodehi3 == 7 ? &X
+      |                                                       ^
+      |                      (                               )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1208:55: note: place parentheses around the '?:' expression to evaluate it first
+ 1208 |       uint8_t *reg = opcode % 4 == 2 | opcodehi3 == 7 ? &X
+      |                                                       ^
+      |                                        (
+ 1209 |                      : opcode % 4 == 1                ? &A
+ 1210 |                                                       : &Y;
+      |
+      |                                                           )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1246:32: warning: operator '>>' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+ 1246 |                 shift_hi >> 14 - fine_x & 2 | shift_lo >> 15 - fine_x & 1;
+      |                          ~~ ~~~^~~~~~~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:1246:32: note: place parentheses around the '-' expression to silence this warning
+ 1246 |                 shift_hi >> 14 - fine_x & 2 | shift_lo >> 15 - fine_x & 1;
+      |                                ^
+      |                             (          )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1246:62: warning: operator '>>' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+ 1246 |                 shift_hi >> 14 - fine_x & 2 | shift_lo >> 15 - fine_x & 1;
+      |                                                        ~~ ~~~^~~~~~~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:1246:62: note: place parentheses around the '-' expression to silence this warning
+ 1246 |                 shift_hi >> 14 - fine_x & 2 | shift_lo >> 15 - fine_x & 1;
+      |                                                              ^
+      |                                                           (          )
+D:\2026work\smolnes\src\deobfuscated_win32.c:1248:32: warning: operator '>>' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+ 1248 |                 shift_at >> 28 - fine_x * 2 & 12;
+      |                          ~~ ~~~^~~~~~~~~~~~
+D:\2026work\smolnes\src\deobfuscated_win32.c:1248:32: note: place parentheses around the '-' expression to silence this warning
+ 1248 |                 shift_at >> 28 - fine_x * 2 & 12;
+      |                                ^
+      |                             (              )
+9 warnings generated.
+                       Ultimate Packer for eXecutables
+                          Copyright (C) 1996 - 2026
+UPX 5.3.0       Markus Oberhumer, Laszlo Molnar & John Reiser   Oct 28th 2026
+
+        File size         Ratio      Format      Name
+   --------------------   ------   -----------   -----------
+     17920 ->     12288   68.57%    win64/pe     smolnes-v3.6-clang-x64-upx.exe
+
+Packed 1 file.
+                       Ultimate Packer for eXecutables
+                          Copyright (C) 1996 - 2026
+UPX 5.3.0       Markus Oberhumer, Laszlo Molnar & John Reiser   Oct 28th 2026
+
+testing D:\2026work\smolnes\dist\V3.6\final\release\smolnes-v3.6-clang-x64-upx.exe [OK]
+
+Tested 1 file.
