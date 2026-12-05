@@ -24,7 +24,7 @@ call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Too
 if errorlevel 1 exit /b 1
 "%LIBTOOL%" /nologo /def:"%MALLOC_DEF%" /machine:x86 /out:"%MALLOC_LIB%"
 if errorlevel 1 exit /b 1
-set "FLAGS=--target=i686-pc-windows-msvc -Oz -fms-extensions -fms-compatibility -fms-compatibility-version=19.44 -fno-stack-protector -fno-unwind-tables -fno-asynchronous-unwind-tables -ffunction-sections -fdata-sections -DNDEBUG -DSMOLNES_ENABLE_7Z_LZMA1"
+set "FLAGS=--target=i686-pc-windows-msvc -Oz -fno-vectorize -fno-slp-vectorize -fms-extensions -fms-compatibility -fms-compatibility-version=19.44 -fno-stack-protector -fno-unwind-tables -fno-asynchronous-unwind-tables -ffunction-sections -fdata-sections -DNDEBUG -DSMOLNES_ENABLE_7Z_LZMA1"
 "%CLANG%" %FLAGS% -c "%SRC%\deobfuscated_win32.c" -o "%OBJ%\v35-x86-main.obj"
 if errorlevel 1 exit /b 1
 "%CLANG%" %FLAGS% -c "%SRC%\apu.c" -o "%OBJ%\v35-x86-apu.obj"

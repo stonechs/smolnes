@@ -21,11 +21,11 @@ V3.5 adds 7z single-file LZMA1 ROM loading to the x86 build by compiling `src/lz
 | Output | Bytes | V3.4 baseline | Change |
 | --- | ---: | ---: | ---: |
 | x86 LLD | 16,384 | 14,848 | +1,536 |
-| x86 Crinkler | 8,405 | 7,594 | +811 |
+| x86 Crinkler | 8,373 | 7,594 | +779 |
 | x64 LLD | 17,920 | 17,920 | 0 |
 | x64 UPX | 12,288 | 12,288 | 0 |
 
-The x86 Crinkler build uses `/COMPMODE:SLOW`; with all other link inputs and options unchanged, it is 26 B smaller than FAST (8,431 B).
+The x86 C build uses `-fno-vectorize -fno-slp-vectorize`, and Crinkler uses `/COMPMODE:SLOW`. The packed output is 32 B smaller than the previous local SLOW build (8,405 B) and 58 B smaller than the FAST baseline (8,431 B). The flags add 28 B to the C-object `.text*` sum, while Crinkler compresses the resulting objects slightly better.
 
 This is the updated local package. The already published GitHub `v3.5` release still contains the previous FAST executable until that release is separately updated.
 
@@ -33,7 +33,7 @@ This is the updated local package. The already published GitHub `v3.5` release s
 
 | Output | Section | V3.4 virtual size → V3.5 | V3.4 raw size → V3.5 | Change |
 | --- | --- | ---: | ---: | ---: |
-| x86 LLD | `.text` | 1,244,472 → 2,293,568 | 14,336 → 14,848 | raw +512; virtual +1,049,096 |
+| x86 LLD | `.text` | 1,244,472 → 2,293,564 | 14,336 → 14,848 | raw +512; virtual +1,049,092 |
 | x86 LLD | `.lzma` | absent → 547 | 0 → 1,024 | new section |
 | x64 LLD | `.text`, `.rdata`, `.data`, `.pdata` | unchanged | unchanged | 0 |
 | x64 UPX | `UPX0`, `UPX1`, `UPX2` | unchanged | unchanged | 0 |
@@ -46,10 +46,10 @@ The official x86 build now compiles the vendored C and assembly directly. The pr
 
 | Metric | V3.4 baseline | V3.5 direct source | Change |
 | --- | ---: | ---: | ---: |
-| x86 LLD `.text` virtual / raw | 1,244,472 / 14,336 B | 2,293,568 / 14,848 B | +1,049,096 / +512 B |
+| x86 LLD `.text` virtual / raw | 1,244,472 / 14,336 B | 2,293,564 / 14,848 B | +1,049,092 / +512 B |
 | x86 LLD `.lzma` virtual / raw | absent | 547 / 1,024 B | +547 / +1,024 B |
 | x86 LLD EXE | 14,848 B | 16,384 B | +1,536 B |
-| x86 Crinkler EXE | 7,594 B | 8,405 B | +811 B |
+| x86 Crinkler EXE | 7,594 B | 8,373 B | +779 B |
 
 Map function extents show `_run_emulator` grew by 152 B (5,453 → 5,605 B); the new C decoder entry and `read_number_fast` occupy about 221 B and 87 B, respectively. The `.lzma` assembly contributes 547 B. Thus the decoder C+assembly occupies 855 B in this integrated build. The earlier 871 B number was from the standalone LzmaCApi map (245 + 79 + 547 B), with different C function boundaries/compiled sizes. These function extents and whole-program section deltas are separate accounting views and should not be added together.
 

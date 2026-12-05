@@ -1,16 +1,16 @@
  smolnes-v3.5-clang-x86
 
- Timestamp is 6b03e766 (Mon Nov 23 02:12:38 2026)
+ Timestamp is 6b1399e7 (Fri Dec  4 23:58:15 2026)
 
  Preferred load address is 0000000000400000
 
  Start         Length     Name                   Class
- 0001:00000000 00002e28H .text                   CODE
- 0001:00002e30 0000006bH .text$mn                CODE
- 0001:00002ea8 00000008H .00cfg                  CODE
- 0001:00002eb0 00000020H .data                   CODE
- 0001:000033b0 00000490H .rdata                  CODE
- 0001:000039a4 0022c59cH .bss                    CODE
+ 0001:00000000 00002e44H .text                   CODE
+ 0001:00002e50 0000006bH .text$mn                CODE
+ 0001:00002ec8 00000008H .00cfg                  CODE
+ 0001:00002ed0 00000020H .data                   CODE
+ 0001:000033d0 00000470H .rdata                  CODE
+ 0001:000039a4 0022c598H .bss                    CODE
  0002:00000000 00000223H .lzma                   CODE
 
   Address         Publics by Value              Rva+Base               Lib:Object
@@ -35,86 +35,84 @@
  0001:00000000       _get_chr_byte              0000000000401000     v35-x86-main.obj
  0001:00000030       _get_nametable_byte        0000000000401030     v35-x86-main.obj
  0001:0000007f       _mem                       000000000040107f     v35-x86-main.obj
- 0001:000006bf       _read_pc                   00000000004016bf     v35-x86-main.obj
- 0001:000006ef       _set_nz                    00000000004016ef     v35-x86-main.obj
- 0001:00000712       _mainCRTStartup            0000000000401712     v35-x86-main.obj
- 0001:00001d98       _apu_clock                 0000000000402d98     v35-x86-apu.obj
- 0001:000020f2       _apu_set_memory_reader     00000000004030f2     v35-x86-apu.obj
- 0001:000020fc       _apu_reset                 00000000004030fc     v35-x86-apu.obj
- 0001:000022ec       _apu_read_status           00000000004032ec     v35-x86-apu.obj
- 0001:0000234c       _apu_irq_pending           000000000040334c     v35-x86-apu.obj
- 0001:00002363       _apu_write                 0000000000403363     v35-x86-apu.obj
- 0001:000027a4       _audio_start               00000000004037a4     v35-x86-audio.obj
- 0001:00002bbb       _audio_set_voice           0000000000403bbb     v35-x86-audio.obj
- 0001:00002c29       _audio_set_pulse_duty      0000000000403c29     v35-x86-audio.obj
- 0001:00002c43       _audio_set_noise_mode      0000000000403c43     v35-x86-audio.obj
- 0001:00002c53       _audio_dmc_reset           0000000000403c53     v35-x86-audio.obj
- 0001:00002c7c       _audio_dmc_event           0000000000403c7c     v35-x86-audio.obj
- 0001:00002cc5       _audio_handle_done         0000000000403cc5     v35-x86-audio.obj
- 0001:00002cf6       _audio_stop                0000000000403cf6     v35-x86-audio.obj
- 0001:00002cfc       _sevenzip_extract_single_lzma1_fast 0000000000403cfc     v35-x86-sevenzip.obj
- 0001:00002e30       __aulldiv                  0000000000403e30     libcmt:ulldiv.obj
- 0001:00002e98       @_guard_check_icall_nop@4  0000000000403e98     libcmt:guard_support.obj
- 0001:00002e9b       _free                      0000000000403e9b     msvcrt-malloc:msvcrt.dll
- 0001:00002ea1       _malloc                    0000000000403ea1     msvcrt-malloc:msvcrt.dll
- 0001:00002ea8       ___guard_check_icall_fptr  0000000000403ea8     libcmt:guard_support.obj
- 0001:00002eac       ___castguard_check_failure_os_handled_fptr 0000000000403eac     libcmt:guard_support.obj
- 0001:00002eb0       _prgbits                   0000000000403eb0     v35-x86-main.obj
- 0001:00002eb1       _chrbits                   0000000000403eb1     v35-x86-main.obj
- 0001:00002eb2       _P                         0000000000403eb2     v35-x86-main.obj
- 0001:00002eb3       _S                         0000000000403eb3     v35-x86-main.obj
- 0001:00002eb4       _mask                      0000000000403eb4     v35-x86-main.obj
- 0001:00002ec8       ___security_cookie         0000000000403ec8     v35-x86-main.obj
- 0001:00003010       __imp__free                0000000000404010     msvcrt-malloc:msvcrt.dll
- 0001:00003014       __imp__malloc              0000000000404014     msvcrt-malloc:msvcrt.dll
- 0001:0000301c       __imp__CancelWaitableTimer@4 000000000040401c     kernel32:KERNEL32.dll
- 0001:00003020       __imp__CloseHandle@4       0000000000404020     kernel32:KERNEL32.dll
- 0001:00003024       __imp__CreateFileA@28      0000000000404024     kernel32:KERNEL32.dll
- 0001:00003028       __imp__CreateWaitableTimerA@12 0000000000404028     kernel32:KERNEL32.dll
- 0001:0000302c       __imp__ExitProcess@4       000000000040402c     kernel32:KERNEL32.dll
- 0001:00003030       __imp__GetCommandLineA@0   0000000000404030     kernel32:KERNEL32.dll
- 0001:00003034       __imp__GetModuleHandleA@4  0000000000404034     kernel32:KERNEL32.dll
- 0001:00003038       __imp__ReadFile@20         0000000000404038     kernel32:KERNEL32.dll
- 0001:0000303c       __imp__SetWaitableTimer@24 000000000040403c     kernel32:KERNEL32.dll
- 0001:00003044       __imp__AdjustWindowRect@12 0000000000404044     user32:USER32.dll
- 0001:00003048       __imp__BeginPaint@8        0000000000404048     user32:USER32.dll
- 0001:0000304c       __imp__CreateWindowExA@48  000000000040404c     user32:USER32.dll
- 0001:00003050       __imp__DefWindowProcA@16   0000000000404050     user32:USER32.dll
- 0001:00003054       __imp__DestroyWindow@4     0000000000404054     user32:USER32.dll
- 0001:00003058       __imp__DispatchMessageA@4  0000000000404058     user32:USER32.dll
- 0001:0000305c       __imp__EndPaint@8          000000000040405c     user32:USER32.dll
- 0001:00003060       __imp__GetAsyncKeyState@4  0000000000404060     user32:USER32.dll
- 0001:00003064       __imp__GetClientRect@8     0000000000404064     user32:USER32.dll
- 0001:00003068       __imp__GetForegroundWindow@0 0000000000404068     user32:USER32.dll
- 0001:0000306c       __imp__InvalidateRect@12   000000000040406c     user32:USER32.dll
- 0001:00003070       __imp__LoadCursorA@8       0000000000404070     user32:USER32.dll
- 0001:00003074       __imp__MessageBoxA@16      0000000000404074     user32:USER32.dll
- 0001:00003078       __imp__MsgWaitForMultipleObjects@20 0000000000404078     user32:USER32.dll
- 0001:0000307c       __imp__PeekMessageA@20     000000000040407c     user32:USER32.dll
- 0001:00003080       __imp__PostQuitMessage@4   0000000000404080     user32:USER32.dll
- 0001:00003084       __imp__RegisterClassExA@4  0000000000404084     user32:USER32.dll
- 0001:00003088       __imp__ShowWindow@8        0000000000404088     user32:USER32.dll
- 0001:0000308c       __imp__TranslateMessage@4  000000000040408c     user32:USER32.dll
- 0001:00003090       __imp__UpdateWindow@4      0000000000404090     user32:USER32.dll
- 0001:00003098       __imp__StretchDIBits@52    0000000000404098     gdi32:GDI32.dll
- 0001:000030a0       __imp__GetOpenFileNameA@4  00000000004040a0     comdlg32:COMDLG32.dll
- 0001:000030a8       __imp__waveOutClose@4      00000000004040a8     winmm:WINMM.dll
- 0001:000030ac       __imp__waveOutOpen@24      00000000004040ac     winmm:WINMM.dll
- 0001:000030b0       __imp__waveOutPrepareHeader@12 00000000004040b0     winmm:WINMM.dll
- 0001:000030b4       __imp__waveOutReset@4      00000000004040b4     winmm:WINMM.dll
- 0001:000030b8       __imp__waveOutUnprepareHeader@12 00000000004040b8     winmm:WINMM.dll
- 0001:000030bc       __imp__waveOutWrite@12     00000000004040bc     winmm:WINMM.dll
- 0001:000033b0       __xmm@0000000000000000272528260d095a58 00000000004043b0     v35-x86-main.obj
- 0001:000033c0       __xmm@00000003000000000000000180000000 00000000004043c0     v35-x86-main.obj
- 0001:000033d0       __xmm@00000001000000000000008000000000 00000000004043d0     v35-x86-main.obj
- 0001:000033e0       __xmm@0000000000000000000000ff000000fc 00000000004043e0     v35-x86-main.obj
- 0001:000033f0       __xmm@0000000000000000000000ff000000fd 00000000004043f0     v35-x86-main.obj
- 0001:00003400       __real@00000010            0000000000404400     v35-x86-main.obj
- 0001:00003404       __real@00000032            0000000000404404     v35-x86-main.obj
- 0001:00003410       __xmm@00000001000000000000000000000000 0000000000404410     v35-x86-main.obj
- 0001:00003420       __xmm@000000e0000001000000000000000000 0000000000404420     v35-x86-main.obj
- 0001:00003750       __xmm@001000040002ee000000bb8000020001 0000000000404750     v35-x86-audio.obj
- 0001:00003760       __xmm@00000000000000000000000100000001 0000000000404760     v35-x86-audio.obj
+ 0001:000006c1       _read_pc                   00000000004016c1     v35-x86-main.obj
+ 0001:000006f1       _set_nz                    00000000004016f1     v35-x86-main.obj
+ 0001:00000714       _mainCRTStartup            0000000000401714     v35-x86-main.obj
+ 0001:00001dc4       _apu_clock                 0000000000402dc4     v35-x86-apu.obj
+ 0001:0000211e       _apu_set_memory_reader     000000000040311e     v35-x86-apu.obj
+ 0001:00002128       _apu_reset                 0000000000403128     v35-x86-apu.obj
+ 0001:00002318       _apu_read_status           0000000000403318     v35-x86-apu.obj
+ 0001:00002378       _apu_irq_pending           0000000000403378     v35-x86-apu.obj
+ 0001:0000238f       _apu_write                 000000000040338f     v35-x86-apu.obj
+ 0001:000027d8       _audio_start               00000000004037d8     v35-x86-audio.obj
+ 0001:00002bd8       _audio_set_voice           0000000000403bd8     v35-x86-audio.obj
+ 0001:00002c46       _audio_set_pulse_duty      0000000000403c46     v35-x86-audio.obj
+ 0001:00002c60       _audio_set_noise_mode      0000000000403c60     v35-x86-audio.obj
+ 0001:00002c70       _audio_dmc_reset           0000000000403c70     v35-x86-audio.obj
+ 0001:00002c99       _audio_dmc_event           0000000000403c99     v35-x86-audio.obj
+ 0001:00002ce2       _audio_handle_done         0000000000403ce2     v35-x86-audio.obj
+ 0001:00002d13       _audio_stop                0000000000403d13     v35-x86-audio.obj
+ 0001:00002d18       _sevenzip_extract_single_lzma1_fast 0000000000403d18     v35-x86-sevenzip.obj
+ 0001:00002e50       __aulldiv                  0000000000403e50     libcmt:ulldiv.obj
+ 0001:00002eb8       @_guard_check_icall_nop@4  0000000000403eb8     libcmt:guard_support.obj
+ 0001:00002ebb       _free                      0000000000403ebb     msvcrt-malloc:msvcrt.dll
+ 0001:00002ec1       _malloc                    0000000000403ec1     msvcrt-malloc:msvcrt.dll
+ 0001:00002ec8       ___guard_check_icall_fptr  0000000000403ec8     libcmt:guard_support.obj
+ 0001:00002ecc       ___castguard_check_failure_os_handled_fptr 0000000000403ecc     libcmt:guard_support.obj
+ 0001:00002ed0       _prgbits                   0000000000403ed0     v35-x86-main.obj
+ 0001:00002ed1       _chrbits                   0000000000403ed1     v35-x86-main.obj
+ 0001:00002ed2       _P                         0000000000403ed2     v35-x86-main.obj
+ 0001:00002ed3       _S                         0000000000403ed3     v35-x86-main.obj
+ 0001:00002ed4       _mask                      0000000000403ed4     v35-x86-main.obj
+ 0001:00002ee8       ___security_cookie         0000000000403ee8     v35-x86-main.obj
+ 0001:00003030       __imp__free                0000000000404030     msvcrt-malloc:msvcrt.dll
+ 0001:00003034       __imp__malloc              0000000000404034     msvcrt-malloc:msvcrt.dll
+ 0001:0000303c       __imp__CancelWaitableTimer@4 000000000040403c     kernel32:KERNEL32.dll
+ 0001:00003040       __imp__CloseHandle@4       0000000000404040     kernel32:KERNEL32.dll
+ 0001:00003044       __imp__CreateFileA@28      0000000000404044     kernel32:KERNEL32.dll
+ 0001:00003048       __imp__CreateWaitableTimerA@12 0000000000404048     kernel32:KERNEL32.dll
+ 0001:0000304c       __imp__ExitProcess@4       000000000040404c     kernel32:KERNEL32.dll
+ 0001:00003050       __imp__GetCommandLineA@0   0000000000404050     kernel32:KERNEL32.dll
+ 0001:00003054       __imp__GetModuleHandleA@4  0000000000404054     kernel32:KERNEL32.dll
+ 0001:00003058       __imp__ReadFile@20         0000000000404058     kernel32:KERNEL32.dll
+ 0001:0000305c       __imp__SetWaitableTimer@24 000000000040405c     kernel32:KERNEL32.dll
+ 0001:00003064       __imp__AdjustWindowRect@12 0000000000404064     user32:USER32.dll
+ 0001:00003068       __imp__BeginPaint@8        0000000000404068     user32:USER32.dll
+ 0001:0000306c       __imp__CreateWindowExA@48  000000000040406c     user32:USER32.dll
+ 0001:00003070       __imp__DefWindowProcA@16   0000000000404070     user32:USER32.dll
+ 0001:00003074       __imp__DestroyWindow@4     0000000000404074     user32:USER32.dll
+ 0001:00003078       __imp__DispatchMessageA@4  0000000000404078     user32:USER32.dll
+ 0001:0000307c       __imp__EndPaint@8          000000000040407c     user32:USER32.dll
+ 0001:00003080       __imp__GetAsyncKeyState@4  0000000000404080     user32:USER32.dll
+ 0001:00003084       __imp__GetClientRect@8     0000000000404084     user32:USER32.dll
+ 0001:00003088       __imp__GetForegroundWindow@0 0000000000404088     user32:USER32.dll
+ 0001:0000308c       __imp__InvalidateRect@12   000000000040408c     user32:USER32.dll
+ 0001:00003090       __imp__LoadCursorA@8       0000000000404090     user32:USER32.dll
+ 0001:00003094       __imp__MessageBoxA@16      0000000000404094     user32:USER32.dll
+ 0001:00003098       __imp__MsgWaitForMultipleObjects@20 0000000000404098     user32:USER32.dll
+ 0001:0000309c       __imp__PeekMessageA@20     000000000040409c     user32:USER32.dll
+ 0001:000030a0       __imp__PostQuitMessage@4   00000000004040a0     user32:USER32.dll
+ 0001:000030a4       __imp__RegisterClassExA@4  00000000004040a4     user32:USER32.dll
+ 0001:000030a8       __imp__ShowWindow@8        00000000004040a8     user32:USER32.dll
+ 0001:000030ac       __imp__TranslateMessage@4  00000000004040ac     user32:USER32.dll
+ 0001:000030b0       __imp__UpdateWindow@4      00000000004040b0     user32:USER32.dll
+ 0001:000030b8       __imp__StretchDIBits@52    00000000004040b8     gdi32:GDI32.dll
+ 0001:000030c0       __imp__GetOpenFileNameA@4  00000000004040c0     comdlg32:COMDLG32.dll
+ 0001:000030c8       __imp__waveOutClose@4      00000000004040c8     winmm:WINMM.dll
+ 0001:000030cc       __imp__waveOutOpen@24      00000000004040cc     winmm:WINMM.dll
+ 0001:000030d0       __imp__waveOutPrepareHeader@12 00000000004040d0     winmm:WINMM.dll
+ 0001:000030d4       __imp__waveOutReset@4      00000000004040d4     winmm:WINMM.dll
+ 0001:000030d8       __imp__waveOutUnprepareHeader@12 00000000004040d8     winmm:WINMM.dll
+ 0001:000030dc       __imp__waveOutWrite@12     00000000004040dc     winmm:WINMM.dll
+ 0001:000033d0       __xmm@00000003000000000000000180000000 00000000004043d0     v35-x86-main.obj
+ 0001:000033e0       __xmm@00000001000000000000008000000000 00000000004043e0     v35-x86-main.obj
+ 0001:000033f0       __xmm@0000000000000000000000ff000000fc 00000000004043f0     v35-x86-main.obj
+ 0001:00003400       __xmm@0000000000000000000000ff000000fd 0000000000404400     v35-x86-main.obj
+ 0001:00003410       __real@00000010            0000000000404410     v35-x86-main.obj
+ 0001:00003414       __real@00000032            0000000000404414     v35-x86-main.obj
+ 0001:00003420       __xmm@00000001000000000000000000000000 0000000000404420     v35-x86-main.obj
+ 0001:00003430       __xmm@000000e0000001000000000000000000 0000000000404430     v35-x86-main.obj
+ 0001:00003760       __xmm@001000040002ee000000bb8000020001 0000000000404760     v35-x86-audio.obj
  0001:00003780       __load_config_used         0000000000404780     libcmt:loadcfg.obj
  0001:00003840       ??_C@_0BG@MNMHCJLB@smolnes?9native?9window?$AA@ 0000000000404840     v35-x86-main.obj
  0001:00003856       ??_C@_0CF@GMBDDFFK@Could?5not?5create?5the?5emulator?5wi@ 0000000000404856     v35-x86-main.obj
@@ -185,37 +183,37 @@
  0001:0010a352       _frame_buffer              000000000050b352     v35-x86-main.obj
  0002:00000000       _lzma_static_x86_run       0000000000631000     v35-x86-lzma.obj
 
- entry point at         0001:00000712
+ entry point at         0001:00000714
 
  Static symbols
 
  0000:00000000       __guard_fids__             0000000000400000     libcmt:guard_support.obj
- 0001:000007b3       _run_emulator              00000000004017b3     v35-x86-main.obj
- 0001:00001c14       _apu_read_dmc_memory       0000000000402c14     v35-x86-main.obj
- 0001:00001c30       _pump_native_messages      0000000000402c30     v35-x86-main.obj
- 0001:00001c94       _window_proc@16            0000000000402c94     v35-x86-main.obj
- 0001:000020b9       _dmc_active                00000000004030b9     v35-x86-apu.obj
- 0001:00002191       _render_channels           0000000000403191     v35-x86-apu.obj
- 0001:00002625       _clock_quarter_frame       0000000000403625     v35-x86-apu.obj
- 0001:000026d6       _clock_half_frame          00000000004036d6     v35-x86-apu.obj
- 0001:00002772       _pulse_target              0000000000403772     v35-x86-apu.obj
- 0001:000028d7       _audio_render_block        00000000004038d7     v35-x86-audio.obj
- 0001:00002b64       _audio_release_device      0000000000403b64     v35-x86-audio.obj
- 0001:00002dd9       _read_number_fast          0000000000403dd9     v35-x86-sevenzip.obj
- 0001:00002e30       $$000000                   0000000000403e30     libcmt:ulldiv.obj
- 0001:00002e52       L1                         0000000000403e52     libcmt:ulldiv.obj
- 0001:00002e60       L3                         0000000000403e60     libcmt:ulldiv.obj
- 0001:00002e8e       L4                         0000000000403e8e     libcmt:ulldiv.obj
- 0001:00002e8f       L5                         0000000000403e8f     libcmt:ulldiv.obj
- 0001:00002e93       L2                         0000000000403e93     libcmt:ulldiv.obj
- 0001:00002ecc       _audio_dmc_level           0000000000403ecc     v35-x86-audio.obj
- 0001:00003430       _nes_palette_rgb565        0000000000404430     v35-x86-main.obj
- 0001:000034b0       ___const.create_native_window.rect 00000000004044b0     v35-x86-main.obj
- 0001:000034c0       _frame_bitmap_info         00000000004044c0     v35-x86-main.obj
- 0001:0000365c       _frame_times               000000000040465c     v35-x86-apu.obj
- 0001:00003670       _dmc_periods               0000000000404670     v35-x86-apu.obj
- 0001:00003690       _length_table              0000000000404690     v35-x86-apu.obj
- 0001:000036b0       _noise_periods             00000000004046b0     v35-x86-apu.obj
+ 0001:000007b5       _run_emulator              00000000004017b5     v35-x86-main.obj
+ 0001:00001c40       _apu_read_dmc_memory       0000000000402c40     v35-x86-main.obj
+ 0001:00001c5c       _pump_native_messages      0000000000402c5c     v35-x86-main.obj
+ 0001:00001cc0       _window_proc@16            0000000000402cc0     v35-x86-main.obj
+ 0001:000020e5       _dmc_active                00000000004030e5     v35-x86-apu.obj
+ 0001:000021bd       _render_channels           00000000004031bd     v35-x86-apu.obj
+ 0001:00002658       _clock_quarter_frame       0000000000403658     v35-x86-apu.obj
+ 0001:00002709       _clock_half_frame          0000000000403709     v35-x86-apu.obj
+ 0001:000027a5       _pulse_target              00000000004037a5     v35-x86-apu.obj
+ 0001:0000290b       _audio_render_block        000000000040390b     v35-x86-audio.obj
+ 0001:00002b81       _audio_release_device      0000000000403b81     v35-x86-audio.obj
+ 0001:00002df5       _read_number_fast          0000000000403df5     v35-x86-sevenzip.obj
+ 0001:00002e50       $$000000                   0000000000403e50     libcmt:ulldiv.obj
+ 0001:00002e72       L1                         0000000000403e72     libcmt:ulldiv.obj
+ 0001:00002e80       L3                         0000000000403e80     libcmt:ulldiv.obj
+ 0001:00002eae       L4                         0000000000403eae     libcmt:ulldiv.obj
+ 0001:00002eaf       L5                         0000000000403eaf     libcmt:ulldiv.obj
+ 0001:00002eb3       L2                         0000000000403eb3     libcmt:ulldiv.obj
+ 0001:00002eec       _audio_dmc_level           0000000000403eec     v35-x86-audio.obj
+ 0001:00003440       _nes_palette_rgb565        0000000000404440     v35-x86-main.obj
+ 0001:000034c0       ___const.create_native_window.rect 00000000004044c0     v35-x86-main.obj
+ 0001:000034d0       _frame_bitmap_info         00000000004044d0     v35-x86-main.obj
+ 0001:0000366c       _frame_times               000000000040466c     v35-x86-apu.obj
+ 0001:00003680       _dmc_periods               0000000000404680     v35-x86-apu.obj
+ 0001:000036a0       _length_table              00000000004046a0     v35-x86-apu.obj
+ 0001:000036c0       _noise_periods             00000000004046c0     v35-x86-apu.obj
  0001:00003770       _audio_render_frames.duty_phase 0000000000404770     v35-x86-audio.obj
  0001:0000a304       _rom_header                000000000040b304     v35-x86-main.obj
  0001:00128354       _main_window               0000000000529354     v35-x86-main.obj
@@ -234,24 +232,24 @@
  0001:002287e8       _apu_time                  00000000006297e8     v35-x86-apu.obj
  0001:002287f0       _frame_base                00000000006297f0     v35-x86-apu.obj
  0001:002287f8       _frame_step                00000000006297f8     v35-x86-apu.obj
- 0001:002287fc       _dmc                       00000000006297fc     v35-x86-apu.obj
- 0001:00228814       _dmc_memory_reader         0000000000629814     v35-x86-apu.obj
- 0001:00228818       _channels                  0000000000629818     v35-x86-apu.obj
- 0001:00228868       _frame_irq                 0000000000629868     v35-x86-apu.obj
- 0001:00228869       _frame_mode                0000000000629869     v35-x86-apu.obj
- 0001:0022886a       _enabled_channels          000000000062986a     v35-x86-apu.obj
- 0001:0022886b       _frame_irq_inhibit         000000000062986b     v35-x86-apu.obj
- 0001:0022886c       _audio_device              000000000062986c     v35-x86-audio.obj
- 0001:00228870       _audio_controls            0000000000629870     v35-x86-audio.obj
- 0001:002288c0       _audio_runtime             00000000006298c0     v35-x86-audio.obj
- 0001:00228910       _audio_headers             0000000000629910     v35-x86-audio.obj
- 0001:002289b0       _audio_buffers             00000000006299b0     v35-x86-audio.obj
- 0001:0022af30       _audio_dmc_tail            000000000062bf30     v35-x86-audio.obj
- 0001:0022af34       _audio_dmc_head            000000000062bf34     v35-x86-audio.obj
- 0001:0022af38       _audio_dmc_cycle           000000000062bf38     v35-x86-audio.obj
- 0001:0022af3c       _audio_dmc_cycle_fraction  000000000062bf3c     v35-x86-audio.obj
- 0001:0022af40       _audio_dmc_event_cycles    000000000062bf40     v35-x86-audio.obj
- 0001:0022ef40       _audio_dmc_event_levels    000000000062ff40     v35-x86-audio.obj
+ 0001:002287fa       _dmc                       00000000006297fa     v35-x86-apu.obj
+ 0001:00228810       _dmc_memory_reader         0000000000629810     v35-x86-apu.obj
+ 0001:00228814       _channels                  0000000000629814     v35-x86-apu.obj
+ 0001:00228864       _frame_irq                 0000000000629864     v35-x86-apu.obj
+ 0001:00228865       _frame_mode                0000000000629865     v35-x86-apu.obj
+ 0001:00228866       _enabled_channels          0000000000629866     v35-x86-apu.obj
+ 0001:00228867       _frame_irq_inhibit         0000000000629867     v35-x86-apu.obj
+ 0001:00228868       _audio_device              0000000000629868     v35-x86-audio.obj
+ 0001:0022886c       _audio_controls            000000000062986c     v35-x86-audio.obj
+ 0001:002288bc       _audio_runtime             00000000006298bc     v35-x86-audio.obj
+ 0001:0022890c       _audio_headers             000000000062990c     v35-x86-audio.obj
+ 0001:002289ac       _audio_buffers             00000000006299ac     v35-x86-audio.obj
+ 0001:0022af2c       _audio_dmc_tail            000000000062bf2c     v35-x86-audio.obj
+ 0001:0022af30       _audio_dmc_head            000000000062bf30     v35-x86-audio.obj
+ 0001:0022af34       _audio_dmc_cycle           000000000062bf34     v35-x86-audio.obj
+ 0001:0022af38       _audio_dmc_cycle_fraction  000000000062bf38     v35-x86-audio.obj
+ 0001:0022af3c       _audio_dmc_event_cycles    000000000062bf3c     v35-x86-audio.obj
+ 0001:0022ef3c       _audio_dmc_event_levels    000000000062ff3c     v35-x86-audio.obj
  0002:00000007       _start                     0000000000631007     v35-x86-lzma.obj
  0002:00000057       _rc_bit1                   0000000000631057     v35-x86-lzma.obj
  0002:00000083       _rc_bit1.1                 0000000000631083     v35-x86-lzma.obj

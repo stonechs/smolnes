@@ -7,7 +7,7 @@
 - V3.5：x86 新增单文件、单数据流 LZMA1 `.7z` ROM 支持；x64 仍只支持 `.nes`。四个 exe 已发布在 GitHub Release [`v3.5`](https://github.com/stonechs/smolnes/releases/tag/v3.5)。
 - 发布提交：`6998e68`；标签 `v3.5` 指向该提交，`main` 和标签均已推送到 `stonechs`。
 - GitHub `v3.5` 发布输出：x86 LLD 16,384 B、x86 Crinkler FAST 8,431 B、x64 LLD 17,920 B、x64 UPX 12,288 B。
-- 本地 V3.5 正式构建配置已将 Crinkler 改为 SLOW；同样参数和对象下 x86 Crinkler 为 8,405 B（比 FAST 小 26 B）。当前本地包的校验和见 `dist/V3.5/final/release/SHA256SUMS.txt`；此次本地提交尚未推送，GitHub Release 仍是 FAST 版。
+- 本地 V3.5 x86 构建新增 `-fno-vectorize -fno-slp-vectorize`，Crinkler 使用 SLOW，输出为 8,373 B；比前一版本地 SLOW 输出少 32 B，比 FAST 原版少 58 B。C 对象 `.text*` 总量增加 28 B，LLD `.text` virtual size 从 2,293,568 降至 2,293,564 B，raw 仍为 14,848 B。校验和见 `dist/V3.5/final/release/SHA256SUMS.txt`；本地提交尚未推送，GitHub Release 仍是原 FAST 版。
 - 验证：无窗口回归测试在 debug/release 路径各有 116 项通过、3 项不支持格式跳过、0 项失败；未在本次发布中运行 GUI、完整游戏或音频设备测试。
 - 文档：根 README 说明相对上游的 SDL 移除、PPU 渲染调整、DMC 修正和时钟方案。
 - 音频实验（未发布）：在当前 `src/audio_win32.c` 的脉冲波生成中加入 PolyBLEP；与 V3.1 原始源码的 PCM 探针对比，10–23 kHz 高次谐波功率/基波从 0.01349 降到 0.00721（约下降 46.5%）。x86 Crinkler 候选增加 94 B；V3.1 正式文件未改。合成波形探针和 x86/x64 链接通过，未启动 GUI 或对实际 ROM 做听感确认。详见 `docs/audio-polyblep-experiment.md`。

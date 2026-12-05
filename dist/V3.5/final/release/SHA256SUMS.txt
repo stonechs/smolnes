@@ -1,4 +1,4 @@
 f748aa85158a283be7b62ef0439c7ffafedae75bbc564bb014413dcb6500edd0  smolnes-v3.5-clang-x64-upx.exe
 dc3fd5ec1fcdd535b09e40ba7c8bc875a82fbc02fe51281fd55164dea92c7816  smolnes-v3.5-clang-x64.exe
-6a63e89cdae4be192d5acbc3d7b120fa24cccdfa212f5eefc3f68c37bc3e2ce3  smolnes-v3.5-clang-x86-crinkler.exe
-4a39814abb70c78858fccf72f3b544e689c81eed72fb8a53cdb9c22ba4742c25  smolnes-v3.5-clang-x86.exe
+5925092fc053a4c1d652cd65ff08029dfe919be50d62a7fec4293795f10904f7  smolnes-v3.5-clang-x86-crinkler.exe
+f0d55741ceb265ed8cf07865a4f0628014e75a4161eaae4255b428a895faecfb  smolnes-v3.5-clang-x86.exe
