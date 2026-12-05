@@ -2,6 +2,7 @@
 
 更新日期：2026-11-23
 
+- 2026-12-04：默认 NES 调色板改为 VirtuaNES 0.97 的 `m_PalDefault` 64 色表，并按本项目 DIB 的通道掩码转换；标题面板颜色索引 `0x17` 对应 VirtuaNES 源色 `#C07000`。完成源码编译核对，未启动 GUI，实际画面尚待确认。
 - 当前基线：smolnes Windows-native V3.5，位于 `dist/V3.5/final/`。
 - V3.5：x86 新增单文件、单数据流 LZMA1 `.7z` ROM 支持；x64 仍只支持 `.nes`。四个 exe 已发布在 GitHub Release [`v3.5`](https://github.com/stonechs/smolnes/releases/tag/v3.5)。
 - 发布提交：`6998e68`；标签 `v3.5` 指向该提交，`main` 和标签均已推送到 `stonechs`。
