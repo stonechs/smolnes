@@ -11,3 +11,4 @@
 - 回归构建显式开启参数宏后，`.text` 为 6,979 B、Crinkler EXE 为 4,308 B。Release map 不再导入 `GetCommandLineA`，仍保留 `GetOpenFileNameA`。
 - Release 与回归构建均成功。没有启动 GUI 或做运行时帧率、游戏回归测试。
 - 命令行宏改动已提交：`238e619`。
+- 单定时器源码提交：a26855。
