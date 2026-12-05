@@ -2,6 +2,8 @@
 
 日期：2026-12-04
 
+- 2026-12-04：默认 NES 调色板改为 VirtuaNES 0.97 的 `m_PalDefault` 64 色表，并按当前 DIB 通道掩码转换；标题背景索引 `0x17` 对应 VirtuaNES 的 `#C07000`。编译核对后未启动 GUI，实际画面待确认。
+
 ## V1.X 定时器与命令行回归入口
 
 - `SMOLNES_AUTOREGRESSION` 仅包围命令行 ROM 参数解析。Release 构建不定义该宏，启动后仍使用 Windows 文件选择框。
