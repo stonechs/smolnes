@@ -483,6 +483,7 @@ static char rom_path[MAX_PATH];
 static OPENFILENAMEA rom_dialog;
 
 static char *select_rom_file(void) {
+#ifdef SMOLNES_AUTOREGRESSION
   char *p = GetCommandLineA();
   if (*p == '"') {
     ++p;
@@ -494,6 +495,7 @@ static char *select_rom_file(void) {
   while (*p == ' ') ++p;
   if (*p)
     return p;
+#endif
   rom_dialog.lStructSize = sizeof rom_dialog;
   rom_dialog.lpstrFile = rom_path;
   rom_dialog.nMaxFile = sizeof rom_path;
