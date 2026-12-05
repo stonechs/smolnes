@@ -43,9 +43,11 @@ V3.5 adds x86 support for single-file, single-stream LZMA1 `.7z` ROMs. x64 conti
 | V3.5 output | Size |
 | --- | ---: |
 | x86 Clang + LLD | 16,384 B |
-| x86 Clang + Crinkler | 8,431 B |
+| x86 Clang + Crinkler SLOW | 8,405 B |
 | x64 Clang + LLD | 17,920 B |
 | x64 Clang + UPX | 12,288 B |
+
+The local V3.5 package now uses Crinkler SLOW for the x86 compressed output. The already published GitHub `v3.5` asset remains the original FAST build at 8,431 B; this update has not been pushed or republished.
 
 The four V3.5 executables are available from the [GitHub Release](https://github.com/stonechs/smolnes/releases/tag/v3.5). Its source snapshot, build files, maps, regression results, release files, and hashes are in [`dist/V3.5/final/`](dist/V3.5/final/). The V3.4 baseline package is in [`dist/V3.4/final/`](dist/V3.4/final/).
 

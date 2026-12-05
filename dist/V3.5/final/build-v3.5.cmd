@@ -37,7 +37,7 @@ if errorlevel 1 exit /b 1
 if errorlevel 1 exit /b 1
 "%LLD%" /nologo /NODEFAULTLIB /SUBSYSTEM:WINDOWS /ENTRY:mainCRTStartup /OPT:REF /OPT:ICF /INCREMENTAL:NO /DYNAMICBASE:NO /FIXED /MACHINE:X86 /MERGE:.rdata=.text /MERGE:.data=.text /MERGE:.idata=.text /SECTION:.text,ERW /MAP:"%MAP%\v35-x86-lld.map" /OUT:"%REL%\smolnes-v3.5-clang-x86.exe" "%OBJ%\v35-x86-main.obj" "%OBJ%\v35-x86-apu.obj" "%OBJ%\v35-x86-audio.obj" "%OBJ%\v35-x86-sevenzip.obj" "%OBJ%\v35-x86-lzma.obj" "%MALLOC_LIB%" kernel32.lib user32.lib gdi32.lib comdlg32.lib winmm.lib libcmt.lib
 if errorlevel 1 exit /b 1
-"%CRINKLER%" /NODEFAULTLIB /ENTRY:mainCRTStartup /SUBSYSTEM:WINDOWS /COMPMODE:FAST /HASHSIZE:32 /HASHTRIES:100 /TRANSFORM:CALLS /OUT:"%REL%\smolnes-v3.5-clang-x86-crinkler.exe" "%OBJ%\v35-x86-main.obj" "%OBJ%\v35-x86-apu.obj" "%OBJ%\v35-x86-audio.obj" "%OBJ%\v35-x86-sevenzip.obj" "%OBJ%\v35-x86-lzma.obj" "%MALLOC_LIB%" kernel32.lib user32.lib gdi32.lib comdlg32.lib winmm.lib libcmt.lib
+"%CRINKLER%" /NODEFAULTLIB /ENTRY:mainCRTStartup /SUBSYSTEM:WINDOWS /COMPMODE:SLOW /HASHSIZE:32 /HASHTRIES:100 /TRANSFORM:CALLS /OUT:"%REL%\smolnes-v3.5-clang-x86-crinkler.exe" "%OBJ%\v35-x86-main.obj" "%OBJ%\v35-x86-apu.obj" "%OBJ%\v35-x86-audio.obj" "%OBJ%\v35-x86-sevenzip.obj" "%OBJ%\v35-x86-lzma.obj" "%MALLOC_LIB%" kernel32.lib user32.lib gdi32.lib comdlg32.lib winmm.lib libcmt.lib
 if errorlevel 1 exit /b 1
 
 call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\VsDevCmd.bat" -arch=x64 -host_arch=x64 >nul

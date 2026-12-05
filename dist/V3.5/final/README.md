@@ -21,9 +21,13 @@ V3.5 adds 7z single-file LZMA1 ROM loading to the x86 build by compiling `src/lz
 | Output | Bytes | V3.4 baseline | Change |
 | --- | ---: | ---: | ---: |
 | x86 LLD | 16,384 | 14,848 | +1,536 |
-| x86 Crinkler | 8,431 | 7,594 | +837 |
+| x86 Crinkler | 8,405 | 7,594 | +811 |
 | x64 LLD | 17,920 | 17,920 | 0 |
 | x64 UPX | 12,288 | 12,288 | 0 |
+
+The x86 Crinkler build uses `/COMPMODE:SLOW`; with all other link inputs and options unchanged, it is 26 B smaller than FAST (8,431 B).
+
+This is the updated local package. The already published GitHub `v3.5` release still contains the previous FAST executable until that release is separately updated.
 
 ## PE section comparison
 
@@ -45,7 +49,7 @@ The official x86 build now compiles the vendored C and assembly directly. The pr
 | x86 LLD `.text` virtual / raw | 1,244,472 / 14,336 B | 2,293,568 / 14,848 B | +1,049,096 / +512 B |
 | x86 LLD `.lzma` virtual / raw | absent | 547 / 1,024 B | +547 / +1,024 B |
 | x86 LLD EXE | 14,848 B | 16,384 B | +1,536 B |
-| x86 Crinkler EXE | 7,594 B | 8,431 B | +837 B |
+| x86 Crinkler EXE | 7,594 B | 8,405 B | +811 B |
 
 Map function extents show `_run_emulator` grew by 152 B (5,453 → 5,605 B); the new C decoder entry and `read_number_fast` occupy about 221 B and 87 B, respectively. The `.lzma` assembly contributes 547 B. Thus the decoder C+assembly occupies 855 B in this integrated build. The earlier 871 B number was from the standalone LzmaCApi map (245 + 79 + 547 B), with different C function boundaries/compiled sizes. These function extents and whole-program section deltas are separate accounting views and should not be added together.
 
