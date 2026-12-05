@@ -1,0 +1,10 @@
+Version: V1.8
+File: smolnes-v1.8-clang-x86.exe
+Size: 8704 B
+SHA256: BAEF42546440E46A23F93A5C511AEB664C6F4CE89B439D135EDA5D092AE5F247
+Architecture: x86
+Clang: -Oz -fno-jump-tables -fno-vectorize -fno-slp-vectorize
+Compiler version: Clang/LLVM 23.1.5
+Packer: none
+Source SHA256: 20EBD702D41D80F463CDF1C465E2FF0E5B9593DA88792EFB47670519A7396155
+

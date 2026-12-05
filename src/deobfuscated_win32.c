@@ -5,7 +5,7 @@
 #include <windows.h>
 #include <commdlg.h>
 
-#ifdef SMOLNES_NO_ERROR_CHECKS
+#ifndef SMOLNES_DEBUG_ERROR_HANDLING
 #define SMOLNES_ERROR_DIALOG(text, title) ((void)0)
 #define SMOLNES_FAIL_IF(condition, action) ((void)0)
 #else
@@ -138,7 +138,8 @@ static void prepare_scanline_sprites(void) {
       scanline_sprite_count++;
     }
   }
-}static void paint_frame(HDC dc, const RECT *client) {
+}
+static void paint_frame(HDC dc, const RECT *client) {
   int width = client->right - client->left;
   int height = client->bottom - client->top;
   if (width <= 0 || height <= 0)
@@ -190,13 +191,19 @@ static int create_native_window(void) {
   window_class.lpfnWndProc = window_proc;
   window_class.hInstance = GetModuleHandleA(NULL);
   window_class.lpszClassName = "smolnes-native-window";
+#ifdef SMOLNES_DEBUG_ERROR_HANDLING
   if (!RegisterClassExA(&window_class))
     return 0;
+#else
+  RegisterClassExA(&window_class);
+#endif
   main_window = CreateWindowExA(
       0, window_class.lpszClassName, "", window_style, 100, 100, 1024, 840,
       NULL, NULL, window_class.hInstance, NULL);
+#ifdef SMOLNES_DEBUG_ERROR_HANDLING
   if (!main_window)
     return 0;
+#endif
   ShowWindow(main_window, SW_SHOWDEFAULT);
   UpdateWindow(main_window);
   return 1;
@@ -211,25 +218,20 @@ static int pump_native_messages(void) {
   return app_running;
 }
 
-#ifndef SMOLNES_OMIT_TIMER_FAILURE_CHECKS
-#define SMOLNES_TIMER_CHECK(expression) \
-  do {                                      \
-    if (!(expression))                     \
-      goto timer_setup_failed;             \
-  } while (0)
-#else
-#define SMOLNES_TIMER_CHECK(expression) ((void)(expression))
-#endif
-
 static int initialize_frame_timers(void) {
   LARGE_INTEGER first_frame;
   first_frame.QuadPart = -170000;
   frame_timer = CreateWaitableTimerA(NULL, FALSE, NULL);
-  SMOLNES_TIMER_CHECK(frame_timer != NULL);
-  SMOLNES_TIMER_CHECK(
-      SetWaitableTimer(frame_timer, &first_frame, 17, NULL, NULL, FALSE));
+#ifdef SMOLNES_DEBUG_ERROR_HANDLING
+  if (!frame_timer)
+    goto timer_setup_failed;
+  if (!SetWaitableTimer(frame_timer, &first_frame, 17, NULL, NULL, FALSE))
+    goto timer_setup_failed;
+#else
+  SetWaitableTimer(frame_timer, &first_frame, 17, NULL, NULL, FALSE);
+#endif
   return 1;
-#ifndef SMOLNES_OMIT_TIMER_FAILURE_CHECKS
+#ifdef SMOLNES_DEBUG_ERROR_HANDLING
 timer_setup_failed:
   if (frame_timer) {
     CancelWaitableTimer(frame_timer);
@@ -240,7 +242,6 @@ timer_setup_failed:
 #endif
 }
 
-#undef SMOLNES_TIMER_CHECK
 // Pace one frame every 17 ms.
 static int wait_for_next_frame(void) {
   DWORD result;
@@ -254,7 +255,9 @@ static int wait_for_next_frame(void) {
         return 0;
       continue;
     }
+#ifdef SMOLNES_DEBUG_ERROR_HANDLING
     return 0;
+#endif
   }
 }
 // Read a byte from CHR ROM or CHR RAM.
@@ -1025,7 +1028,7 @@ shutdown:
   if (frame_timing_log)
     fclose(frame_timing_log);
 #endif
-#ifndef SMOLNES_OMIT_TIMER_SHUTDOWN_CLEANUP
+#ifdef SMOLNES_DEBUG_ERROR_HANDLING
   CancelWaitableTimer(frame_timer);
   CloseHandle(frame_timer);
   frame_timer = NULL;

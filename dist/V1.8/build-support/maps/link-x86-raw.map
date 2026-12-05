@@ -1,0 +1,137 @@
+ smolnes-v1.8-clang-x86
+
+ Timestamp is 6b138778 (Fri Dec  4 22:39:36 2026)
+
+ Preferred load address is 0000000000400000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00001afcH .text                   CODE
+ 0001:00001afc 00000018H .data                   CODE
+ 0001:00001e20 00000134H .rdata                  CODE
+ 0001:00001f98 00124b20H .bss                    CODE
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0001:00000000       _get_chr_byte              0000000000401000     smolnes-v1.8-clang-x86.obj
+ 0001:00000030       _get_nametable_byte        0000000000401030     smolnes-v1.8-clang-x86.obj
+ 0001:0000007f       _mem                       000000000040107f     smolnes-v1.8-clang-x86.obj
+ 0001:000006e5       _read_pc                   00000000004016e5     smolnes-v1.8-clang-x86.obj
+ 0001:00000715       _set_nz                    0000000000401715     smolnes-v1.8-clang-x86.obj
+ 0001:00000738       _mainCRTStartup            0000000000401738     smolnes-v1.8-clang-x86.obj
+ 0001:00001afc       _prgbits                   0000000000402afc     smolnes-v1.8-clang-x86.obj
+ 0001:00001afd       _chrbits                   0000000000402afd     smolnes-v1.8-clang-x86.obj
+ 0001:00001afe       _P                         0000000000402afe     smolnes-v1.8-clang-x86.obj
+ 0001:00001aff       _S                         0000000000402aff     smolnes-v1.8-clang-x86.obj
+ 0001:00001b00       _mask                      0000000000402b00     smolnes-v1.8-clang-x86.obj
+ 0001:00001be4       __imp__CloseHandle@4       0000000000402be4     kernel32:KERNEL32.dll
+ 0001:00001be8       __imp__CreateFileA@28      0000000000402be8     kernel32:KERNEL32.dll
+ 0001:00001bec       __imp__CreateWaitableTimerA@12 0000000000402bec     kernel32:KERNEL32.dll
+ 0001:00001bf0       __imp__ExitProcess@4       0000000000402bf0     kernel32:KERNEL32.dll
+ 0001:00001bf4       __imp__GetModuleHandleA@4  0000000000402bf4     kernel32:KERNEL32.dll
+ 0001:00001bf8       __imp__ReadFile@20         0000000000402bf8     kernel32:KERNEL32.dll
+ 0001:00001bfc       __imp__SetWaitableTimer@24 0000000000402bfc     kernel32:KERNEL32.dll
+ 0001:00001c04       __imp__BeginPaint@8        0000000000402c04     user32:USER32.dll
+ 0001:00001c08       __imp__CreateWindowExA@48  0000000000402c08     user32:USER32.dll
+ 0001:00001c0c       __imp__DefWindowProcA@16   0000000000402c0c     user32:USER32.dll
+ 0001:00001c10       __imp__DestroyWindow@4     0000000000402c10     user32:USER32.dll
+ 0001:00001c14       __imp__DispatchMessageA@4  0000000000402c14     user32:USER32.dll
+ 0001:00001c18       __imp__EndPaint@8          0000000000402c18     user32:USER32.dll
+ 0001:00001c1c       __imp__GetAsyncKeyState@4  0000000000402c1c     user32:USER32.dll
+ 0001:00001c20       __imp__InvalidateRect@12   0000000000402c20     user32:USER32.dll
+ 0001:00001c24       __imp__MsgWaitForMultipleObjects@20 0000000000402c24     user32:USER32.dll
+ 0001:00001c28       __imp__PeekMessageA@20     0000000000402c28     user32:USER32.dll
+ 0001:00001c2c       __imp__RegisterClassExA@4  0000000000402c2c     user32:USER32.dll
+ 0001:00001c30       __imp__ShowWindow@8        0000000000402c30     user32:USER32.dll
+ 0001:00001c34       __imp__TranslateMessage@4  0000000000402c34     user32:USER32.dll
+ 0001:00001c38       __imp__UpdateWindow@4      0000000000402c38     user32:USER32.dll
+ 0001:00001c40       __imp__StretchDIBits@52    0000000000402c40     gdi32:GDI32.dll
+ 0001:00001c48       __imp__GetOpenFileNameA@4  0000000000402c48     comdlg32:COMDLG32.dll
+ 0001:00001e20       __xmm@00000003000000000000000180000000 0000000000402e20     smolnes-v1.8-clang-x86.obj
+ 0001:00001e30       __xmm@00000001000000000000008000000000 0000000000402e30     smolnes-v1.8-clang-x86.obj
+ 0001:00001e40       __xmm@0000000000000000000000ff000000fc 0000000000402e40     smolnes-v1.8-clang-x86.obj
+ 0001:00001e50       __xmm@0000000000000000000000ff000000fd 0000000000402e50     smolnes-v1.8-clang-x86.obj
+ 0001:00001e60       __xmm@00000400000000640000006400c80000 0000000000402e60     smolnes-v1.8-clang-x86.obj
+ 0001:00001e70       __real@00000011            0000000000402e70     smolnes-v1.8-clang-x86.obj
+ 0001:00001e80       __xmm@00000001000000000000000000000000 0000000000402e80     smolnes-v1.8-clang-x86.obj
+ 0001:00001e90       __xmm@000000e0000001000000000000000000 0000000000402e90     smolnes-v1.8-clang-x86.obj
+ 0001:00001f54       ??_C@_0BG@MNMHCJLB@smolnes?9native?9window?$AA@ 0000000000402f54     smolnes-v1.8-clang-x86.obj
+ 0001:00001f6a       ??_C@_0CN@LIMGGHO@NES?5ROMs?5?$CI?$CK?4nes?$CJ?$AA?$CK?4nes?$AAAll?5files@ 0000000000402f6a     smolnes-v1.8-clang-x86.obj
+ 0001:00001f96       ??_C@_00CNPNBAHC@?$AA@     0000000000402f96     smolnes-v1.8-clang-x86.obj
+ 0001:00001f98       _shift_at                  0000000000402f98     smolnes-v1.8-clang-x86.obj
+ 0001:00001f9c       _chrrom                    0000000000402f9c     smolnes-v1.8-clang-x86.obj
+ 0001:00001fa0       _chr                       0000000000402fa0     smolnes-v1.8-clang-x86.obj
+ 0001:00001fa8       _vram                      0000000000402fa8     smolnes-v1.8-clang-x86.obj
+ 0001:000027a8       _mirror                    00000000004037a8     smolnes-v1.8-clang-x86.obj
+ 0001:000027a9       _ram                       00000000004037a9     smolnes-v1.8-clang-x86.obj
+ 0001:000047a9       _ppubuf                    00000000004057a9     smolnes-v1.8-clang-x86.obj
+ 0001:000047aa       _tmp                       00000000004057aa     smolnes-v1.8-clang-x86.obj
+ 0001:000047ac       _V                         00000000004057ac     smolnes-v1.8-clang-x86.obj
+ 0001:000047ae       _chrram                    00000000004057ae     smolnes-v1.8-clang-x86.obj
+ 0001:000067ae       _palette_ram               00000000004077ae     smolnes-v1.8-clang-x86.obj
+ 0001:000067ee       _ppuctrl                   00000000004077ee     smolnes-v1.8-clang-x86.obj
+ 0001:000067f0       _T                         00000000004077f0     smolnes-v1.8-clang-x86.obj
+ 0001:000067f2       _ppumask                   00000000004077f2     smolnes-v1.8-clang-x86.obj
+ 0001:000067f3       _W                         00000000004077f3     smolnes-v1.8-clang-x86.obj
+ 0001:000067f4       _fine_x                    00000000004077f4     smolnes-v1.8-clang-x86.obj
+ 0001:000067f5       _ppustatus                 00000000004077f5     smolnes-v1.8-clang-x86.obj
+ 0001:000067f6       _oam                       00000000004077f6     smolnes-v1.8-clang-x86.obj
+ 0001:000068f6       _keys                      00000000004078f6     smolnes-v1.8-clang-x86.obj
+ 0001:000068f7       _prgram                    00000000004078f7     smolnes-v1.8-clang-x86.obj
+ 0001:000088f7       _rombuf                    00000000004098f7     smolnes-v1.8-clang-x86.obj
+ 0001:001088f7       _prg                       00000000005098f7     smolnes-v1.8-clang-x86.obj
+ 0001:001088fb       _mmc3_chrprg               00000000005098fb     smolnes-v1.8-clang-x86.obj
+ 0001:00108903       _mmc3_bits                 0000000000509903     smolnes-v1.8-clang-x86.obj
+ 0001:00108904       _mmc3_latch                0000000000509904     smolnes-v1.8-clang-x86.obj
+ 0001:00108905       _mmc3_irq                  0000000000509905     smolnes-v1.8-clang-x86.obj
+ 0001:00108906       _mmc1_bits                 0000000000509906     smolnes-v1.8-clang-x86.obj
+ 0001:00108907       _mmc1_data                 0000000000509907     smolnes-v1.8-clang-x86.obj
+ 0001:00108908       _mmc1_ctrl                 0000000000509908     smolnes-v1.8-clang-x86.obj
+ 0001:00108909       _chrbank0                  0000000000509909     smolnes-v1.8-clang-x86.obj
+ 0001:0010890a       _chrbank1                  000000000050990a     smolnes-v1.8-clang-x86.obj
+ 0001:0010890b       _prgbank                   000000000050990b     smolnes-v1.8-clang-x86.obj
+ 0001:0010890c       _rom                       000000000050990c     smolnes-v1.8-clang-x86.obj
+ 0001:00108910       _pc_hi                     0000000000509910     smolnes-v1.8-clang-x86.obj
+ 0001:00108911       _PCL                       0000000000509911     smolnes-v1.8-clang-x86.obj
+ 0001:00108912       _val                       0000000000509912     smolnes-v1.8-clang-x86.obj
+ 0001:00108913       _A                         0000000000509913     smolnes-v1.8-clang-x86.obj
+ 0001:00108914       _X                         0000000000509914     smolnes-v1.8-clang-x86.obj
+ 0001:00108915       _Y                         0000000000509915     smolnes-v1.8-clang-x86.obj
+ 0001:00108916       _addr_lo                   0000000000509916     smolnes-v1.8-clang-x86.obj
+ 0001:00108917       _addr_hi                   0000000000509917     smolnes-v1.8-clang-x86.obj
+ 0001:00108918       _nomem                     0000000000509918     smolnes-v1.8-clang-x86.obj
+ 0001:00108919       _result                    0000000000509919     smolnes-v1.8-clang-x86.obj
+ 0001:0010891a       _cross                     000000000050991a     smolnes-v1.8-clang-x86.obj
+ 0001:0010891b       _opcode                    000000000050991b     smolnes-v1.8-clang-x86.obj
+ 0001:0010891c       _nmi_irq                   000000000050991c     smolnes-v1.8-clang-x86.obj
+ 0001:0010891d       _ntb                       000000000050991d     smolnes-v1.8-clang-x86.obj
+ 0001:0010891e       _ptb_lo                    000000000050991e     smolnes-v1.8-clang-x86.obj
+ 0001:00108920       _scany                     0000000000509920     smolnes-v1.8-clang-x86.obj
+ 0001:00108922       _sum                       0000000000509922     smolnes-v1.8-clang-x86.obj
+ 0001:00108924       _dot                       0000000000509924     smolnes-v1.8-clang-x86.obj
+ 0001:00108926       _atb                       0000000000509926     smolnes-v1.8-clang-x86.obj
+ 0001:00108928       _shift_hi                  0000000000509928     smolnes-v1.8-clang-x86.obj
+ 0001:0010892a       _shift_lo                  000000000050992a     smolnes-v1.8-clang-x86.obj
+ 0001:0010892c       _cycles                    000000000050992c     smolnes-v1.8-clang-x86.obj
+ 0001:0010892e       _frame_buffer              000000000050992e     smolnes-v1.8-clang-x86.obj
+
+ entry point at         0001:00000738
+
+ Static symbols
+
+ 0001:0000078b       _run_emulator              000000000040178b     smolnes-v1.8-clang-x86.obj
+ 0001:0000198f       _pump_native_messages      000000000040298f     smolnes-v1.8-clang-x86.obj
+ 0001:000019e8       _window_proc@16            00000000004029e8     smolnes-v1.8-clang-x86.obj
+ 0001:00001ea0       _nes_palette_rgb565        0000000000402ea0     smolnes-v1.8-clang-x86.obj
+ 0001:00001f20       _frame_bitmap_info         0000000000402f20     smolnes-v1.8-clang-x86.obj
+ 0001:00126930       _window_focused            0000000000527930     smolnes-v1.8-clang-x86.obj
+ 0001:00126934       _rom_dialog                0000000000527934     smolnes-v1.8-clang-x86.obj
+ 0001:0012698c       _rom_path                  000000000052798c     smolnes-v1.8-clang-x86.obj
+ 0001:00126a90       _scanline_sprite_count     0000000000527a90     smolnes-v1.8-clang-x86.obj
+ 0001:00126a91       _scanline_sprite_indices   0000000000527a91     smolnes-v1.8-clang-x86.obj
+ 0001:00126a99       _scanline_sprite_rows      0000000000527a99     smolnes-v1.8-clang-x86.obj
+ 0001:00126aa1       _scanline_sprite_height    0000000000527aa1     smolnes-v1.8-clang-x86.obj
+ 0001:00126aa4       _main_window               0000000000527aa4     smolnes-v1.8-clang-x86.obj
+ 0001:00126aa8       _app_running               0000000000527aa8     smolnes-v1.8-clang-x86.obj
+ 0001:00126aac       _client_width              0000000000527aac     smolnes-v1.8-clang-x86.obj
+ 0001:00126ab0       _client_height             0000000000527ab0     smolnes-v1.8-clang-x86.obj
+ 0001:00126ab4       _frame_timer               0000000000527ab4     smolnes-v1.8-clang-x86.obj

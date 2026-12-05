@@ -1,5 +1,9 @@
 # smolnes
 
+![V1.8 minimum-size executable: 4,256 bytes, x86 Clang + Crinkler](docs/assets/v1x-v1.8-minimum-size.svg)
+
+**V1.8's smallest compressed executable is 4,256 B**: the x86 Clang `-Oz` build packed with Crinkler. See the [V1.8 release notes](dist/V1.8/RELEASE_NOTES.md) and [four release outputs](https://github.com/stonechs/smolnes/releases/tag/v1.8).
+
 A NES emulator in ~5000 significant bytes of c.
 
 ## Features
