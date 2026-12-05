@@ -2,9 +2,12 @@
 
 日期：2026-12-04
 
-## V1.X 命令行回归入口
+## V1.X 定时器与命令行回归入口
 
 - `SMOLNES_AUTOREGRESSION` 仅包围命令行 ROM 参数解析。Release 构建不定义该宏，启动后仍使用 Windows 文件选择框。
 - `scripts/build-v1.7-clang-regression-x86.cmd` 显式开启该宏，回归产物写入被忽略的 `build/regression-x86/`。
-- 使用 Clang 23.1.5、x86、`-Oz` 和 Crinkler FAST/32 MB 配置构建。相较宏未隔离前，Release `.text` 减少 71 B，Crinkler EXE 减少 59 B；LLD EXE 文件大小因对齐保持 9,216 B。
-- 宏开启/关闭构建均成功；map 显示 Release 不再导入 `GetCommandLineA`，仍保留 `GetOpenFileNameA`。没有启动 GUI 或运行时回归测试。
+- 帧节律改为单个 17 ms 周期定时器，名义帧率约 58.82 fps。它比原 16/50 ms 双定时器慢一些；运行时节奏尚未验证。
+- Clang 23.1.5 x86 `-Oz` Release 对比原双定时器、含命令行解析的构建：`.text` 从 7,170 B 降到 6,908 B，Crinkler EXE 从 4,413 B 降到 4,260 B，LLD EXE 从 9,216 B 降到 8,704 B。
+- 回归构建显式开启参数宏后，`.text` 为 6,979 B、Crinkler EXE 为 4,308 B。Release map 不再导入 `GetCommandLineA`，仍保留 `GetOpenFileNameA`。
+- Release 与回归构建均成功。没有启动 GUI 或做运行时帧率、游戏回归测试。
+- 命令行宏改动已提交：`238e619`。

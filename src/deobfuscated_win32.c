@@ -63,9 +63,8 @@ static HWND main_window;
 static int app_running = 1;
 static int window_focused;
 static int client_width, client_height;
-static HANDLE frame_timer_16, frame_timer_50;
+static HANDLE frame_timer;
 static LARGE_INTEGER frame_frequency;
-static unsigned frame_wait_count;
 
 #ifdef SMOLNES_FRAME_TIME_DIAGNOSTICS
 static FILE *frame_timing_log;
@@ -222,59 +221,33 @@ static int pump_native_messages(void) {
 #endif
 
 static int initialize_frame_timers(void) {
-  LARGE_INTEGER first_16ms, first_50ms;
-  first_16ms.QuadPart = -160000;
-  first_50ms.QuadPart = -500000;
-  frame_timer_16 = CreateWaitableTimerA(NULL, FALSE, NULL);
-  SMOLNES_TIMER_CHECK(frame_timer_16 != NULL);
-  frame_timer_50 = CreateWaitableTimerA(NULL, FALSE, NULL);
-  SMOLNES_TIMER_CHECK(frame_timer_50 != NULL);
+  LARGE_INTEGER first_frame;
+  first_frame.QuadPart = -170000;
+  frame_timer = CreateWaitableTimerA(NULL, FALSE, NULL);
+  SMOLNES_TIMER_CHECK(frame_timer != NULL);
   SMOLNES_TIMER_CHECK(
-      SetWaitableTimer(frame_timer_16, &first_16ms, 16, NULL, NULL, FALSE));
-  SMOLNES_TIMER_CHECK(
-      SetWaitableTimer(frame_timer_50, &first_50ms, 50, NULL, NULL, FALSE));
+      SetWaitableTimer(frame_timer, &first_frame, 17, NULL, NULL, FALSE));
   return 1;
 #ifndef SMOLNES_OMIT_TIMER_FAILURE_CHECKS
 timer_setup_failed:
-  if (frame_timer_16) {
-    CancelWaitableTimer(frame_timer_16);
-    CloseHandle(frame_timer_16);
-    frame_timer_16 = NULL;
-  }
-  if (frame_timer_50) {
-    CancelWaitableTimer(frame_timer_50);
-    CloseHandle(frame_timer_50);
-    frame_timer_50 = NULL;
+  if (frame_timer) {
+    CancelWaitableTimer(frame_timer);
+    CloseHandle(frame_timer);
+    frame_timer = NULL;
   }
   return 0;
 #endif
 }
 
 #undef SMOLNES_TIMER_CHECK
-// Pace two frames at 16 ms, then synchronize the third to the 50 ms timer.
+// Pace one frame every 17 ms.
 static int wait_for_next_frame(void) {
-  LARGE_INTEGER first_16ms;
-  HANDLE timer;
   DWORD result;
-
-  if (++frame_wait_count == 3) {
-    frame_wait_count = 0;
-    timer = frame_timer_50;
-  } else {
-    timer = frame_timer_16;
-  }
   for (;;) {
-    result = MsgWaitForMultipleObjects(1, &timer, FALSE, INFINITE, QS_ALLINPUT);
-    if (result == WAIT_OBJECT_0) {
-      if (frame_wait_count == 0) {
-        // Re-anchor the 16 ms cadence at each 50 ms boundary.
-        first_16ms.QuadPart = -160000;
-        if (!SetWaitableTimer(frame_timer_16, &first_16ms, 16,
-                              NULL, NULL, FALSE))
-          return 0;
-      }
+    result = MsgWaitForMultipleObjects(1, &frame_timer, FALSE, INFINITE,
+                                       QS_ALLINPUT);
+    if (result == WAIT_OBJECT_0)
       return app_running;
-    }
     if (result == WAIT_OBJECT_0 + 1) {
       if (!pump_native_messages())
         return 0;
@@ -1052,11 +1025,9 @@ shutdown:
     fclose(frame_timing_log);
 #endif
 #ifndef SMOLNES_OMIT_TIMER_SHUTDOWN_CLEANUP
-  CancelWaitableTimer(frame_timer_16);
-  CancelWaitableTimer(frame_timer_50);
-  CloseHandle(frame_timer_16);
-  CloseHandle(frame_timer_50);
-  frame_timer_16 = frame_timer_50 = NULL;
+  CancelWaitableTimer(frame_timer);
+  CloseHandle(frame_timer);
+  frame_timer = NULL;
 #endif
   return 0;
 }
