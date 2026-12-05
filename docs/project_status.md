@@ -1,6 +1,6 @@
 # 项目状态
 
-更新日期：2026-11-23
+更新日期：2026-12-04
 
 - 2026-12-04：默认 NES 调色板改为 VirtuaNES 0.97 的 `m_PalDefault` 64 色表，并按本项目 DIB 的通道掩码转换；标题面板颜色索引 `0x17` 对应 VirtuaNES 源色 `#C07000`。完成源码编译核对，未启动 GUI，实际画面尚待确认。
 - 当前基线：smolnes Windows-native V3.5，位于 `dist/V3.5/final/`。
